@@ -77,13 +77,14 @@ This ensures:
 ---
 
 ### Project Structure
+```
 ├── fcc-forum-pageviews.csv
 ├── time_series_visualizer.py
 ├── test_module.py
 ├── line_plot.png
 ├── bar_plot.png
 └── box_plot.png
-
+```
 ## ▶️ How to Run
 
 ### 1. Clone the Repository
